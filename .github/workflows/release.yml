@@ -1,0 +1,26 @@
+# When a new ScrapLot.apk is pushed, publish it as GitHub Release v<VERSION> (files ScrapLot.apk + ScrapLot-<VERSION>.apk).
+# Stable download link: https://github.com/markme9/Release-Scrap-App/releases/latest/download/ScrapLot.apk
+name: Publish release
+on:
+  push:
+    branches: [main]
+    paths: ["ScrapLot.apk", "VERSION"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          VER=$(tr -d ' \n\r' < VERSION); TAG="v$VER"
+          cp ScrapLot.apk "ScrapLot-$VER.apk"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" ScrapLot.apk "ScrapLot-$VER.apk" --clobber
+          else
+            gh release create "$TAG" ScrapLot.apk "ScrapLot-$VER.apk" --target "$GITHUB_SHA" --latest --title "ScrapLot $VER" \
+              --notes "ScrapLot Android app $VER. Install: download ScrapLot.apk on your Android phone, open it, allow 'Install unknown apps' if asked, tap Install. Needs Android 5.0+ and Google Chrome."
+          fi

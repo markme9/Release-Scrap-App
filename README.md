@@ -6,6 +6,8 @@ laptop / PC board, e-waste, battery, copper, aluminium, brass). Buyers and selle
 ## Download
 **[⬇ Download ScrapLot.apk](https://github.com/markme9/Release-Scrap-App/releases/latest/download/ScrapLot.apk)** (latest version, ~0.5 MB)
 
+All versions: [Releases](https://github.com/markme9/Release-Scrap-App/releases)
+
 ## Install
 1. Download `ScrapLot.apk` on your Android phone.
 2. Open it. If Android asks, allow **"Install unknown apps"** for your browser / file manager.
