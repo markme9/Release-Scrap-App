@@ -4,7 +4,7 @@ Official Android app of **[scraplot.in](https://scraplot.in)** — free listings
 laptop / PC board, e-waste, battery, copper, aluminium, brass). Buyers and sellers talk directly by call or WhatsApp.
 
 ## Download
-**[⬇ Download ScrapLot.apk](https://github.com/markme9/Release-Scrap-App/releases/latest/download/ScrapLot.apk)** (latest version, ~0.9 MB)
+**[⬇ Download ScrapLot.apk](https://github.com/markme9/Release-Scrap-App/releases/latest/download/ScrapLot.apk)** (latest version, ~0.7 MB)
 
 All versions: [Releases](https://github.com/markme9/Release-Scrap-App/releases)
 
